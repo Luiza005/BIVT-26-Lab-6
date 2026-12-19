@@ -6,7 +6,6 @@ namespace Lab6
 {
     public class Purple
     {
-        #region place for your methods (4+)
 
         public string Reverse(string text, int start, int end)
         {
