@@ -6,7 +6,7 @@ namespace Lab6
 {
     public class Purple
     {
-
+        #region Methods
         public string Reverse(string text, int start, int end)
         {
             return text.Substring(0, start)
